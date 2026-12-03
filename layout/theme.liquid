@@ -10,19 +10,19 @@
   <meta property="og:description" content="{% if page_description %}{{ page_description | escape }}{% else %}END CULTURE — END THE ORDINARY.{% endif %}">
   <meta property="og:url" content="{{ canonical_url }}">
   <meta property="og:type" content="website">
-  <meta property="og:image" content="https:{{ 'end-culture-social.svg' | asset_url }}">
-  <meta property="og:image:width" content="1200">
-  <meta property="og:image:height" content="630">
+  <meta property="og:image" content="{{ 'end-culture-social.svg' | asset_url }}">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="{{ page_title | default: 'END CULTURE' | escape }}">
   <meta name="twitter:description" content="{% if page_description %}{{ page_description | escape }}{% else %}END CULTURE — END THE ORDINARY.{% endif %}">
-  <meta name="twitter:image" content="https:{{ 'end-culture-social.svg' | asset_url }}">
+  <meta name="twitter:image" content="{{ 'end-culture-social.svg' | asset_url }}">
   <title>{{ page_title }}{% unless page_title contains shop.name %} — {{ shop.name }}{% endunless %}</title>
   {{ content_for_header }}
   {{ 'base.css' | asset_url | stylesheet_tag }}
   <script src="{{ 'theme.js' | asset_url }}" defer></script>
+  {% if settings.christmas_enabled %}{{ "christmas.css" | asset_url | stylesheet_tag }}<script src="{{ "christmas.js" | asset_url }}" defer></script>{% endif %}
 </head>
-<body>
+<body{% if settings.christmas_enabled %} class="ec-festive"{% endif %}>
+  {% if settings.christmas_enabled %}<div class="ec-snow" aria-hidden="true"></div>{% endif %}
   {% section 'header' %}
   <main id="MainContent" tabindex="-1">{{ content_for_layout }}</main>
   {% section 'footer' %}

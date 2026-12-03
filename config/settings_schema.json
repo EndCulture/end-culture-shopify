@@ -1,1 +1,27 @@
-[{"name":"theme_info","theme_name":"End Culture","theme_version":"1.0.0","theme_author":"End Culture","theme_documentation_url":"https://help.shopify.com/en/manual/online-store/themes","theme_support_url":"https://help.shopify.com/"}]
+[
+  {
+    "name": "theme_info",
+    "theme_name": "End Culture",
+    "theme_version": "1.0.0",
+    "theme_author": "End Culture",
+    "theme_documentation_url": "https://help.shopify.com/en/manual/online-store/themes",
+    "theme_support_url": "https://help.shopify.com/"
+  },
+  {
+    "name": "Christmas campaign",
+    "settings": [
+      {
+        "type": "checkbox",
+        "id": "christmas_enabled",
+        "label": "Enable Christmas decorations",
+        "default": true
+      },
+      {
+        "type": "text",
+        "id": "christmas_announcement",
+        "label": "Christmas announcement",
+        "default": "DROP 004 — COMING BEFORE CHRISTMAS"
+      }
+    ]
+  }
+]

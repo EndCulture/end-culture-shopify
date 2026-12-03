@@ -1,0 +1,9 @@
+{% if settings.christmas_enabled %}
+<section class="ec-winter" aria-labelledby="winter-{{ section.id }}">
+ <div><span class="micro">{{ section.settings.kicker | escape }}</span><h2 id="winter-{{ section.id }}">{{ section.settings.heading | escape }}</h2><p>{{ section.settings.message | escape }}</p></div>
+ <a href="{{ routes.root_url }}#early-access">{{ section.settings.cta | escape }}</a>
+</section>
+{% endif %}
+{% schema %}
+{"name":"Christmas drop teaser","settings":[{"type":"text","id":"kicker","label":"Kicker","default":"END CULTURE / DECEMBER 2026"},{"type":"text","id":"heading","label":"Heading","default":"DROP 004"},{"type":"text","id":"message","label":"Message","default":"COMING BEFORE CHRISTMAS. Something new is coming."},{"type":"text","id":"cta","label":"Button","default":"GET EARLY ACCESS"}],"presets":[{"name":"Christmas drop teaser"}]}
+{% endschema %}
