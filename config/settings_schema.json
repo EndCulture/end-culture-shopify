@@ -20,7 +20,7 @@
         "type": "text",
         "id": "christmas_announcement",
         "label": "Christmas announcement",
-        "default": "DROP 004 — COMING BEFORE CHRISTMAS"
+        "default": "DROP 001 — COMING BEFORE CHRISTMAS"
       }
     ]
   }
