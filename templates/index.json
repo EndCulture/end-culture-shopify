@@ -13,9 +13,9 @@
       "type": "hero",
       "settings": {
         "eyebrow": "END CULTURE / DROP 001",
-        "heading": "END THE ORDINARY",
-        "subheading": "DROP 001 / T-SHIRTS / COMING SOON",
-        "button": "DISCOVER DROP 001",
+        "heading": "End the ordinary.",
+        "subheading": "Drop 001 — Coming before Christmas",
+        "button": "Discover the release",
         "link": "/search?view=white-tshirt"
       }
     },
@@ -46,11 +46,11 @@
     }
   },
   "order": [
-    "christmas",
     "hero",
+    "christmas",
     "drop001",
-    "earlyaccess",
     "categories",
+    "earlyaccess",
     "statement"
   ]
 }

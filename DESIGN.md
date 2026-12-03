@@ -1,0 +1,2 @@
+# END CULTURE — minimal luxury
+Independent limited-release menswear. Photography first, restrained typography and navigation. Warm paper #f5f3ef, charcoal #242321, muted grey #77736d, fine rules #d5d0c8. Helvetica Neue with medium-weight display headings, readable body text and quiet labels. Responsive gutters 20–80px, sections 36–88px. Square buttons, warm product surfaces, visible keyboard focus, compact seasonal accents. Preserve product imagery, release facts and commerce functionality; avoid fake links, excessive capitals and ornamental motion.

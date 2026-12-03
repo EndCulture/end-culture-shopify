@@ -1,13 +1,13 @@
 <section class="early-access" id="early-access">
   <div class="early-access-inner">
     <span class="micro">{% if settings.christmas_enabled %}DROP 001{% else %}DROP 001{% endif %} / EARLY ACCESS</span>
-    <h2>FIRST IN.</h2>
-    <p>Release details. Early access. Nothing else.</p>
+    <h2>Early access</h2>
+    <p>Sign up for release updates and early access to Drop 001.</p>
     {% form 'customer' %}
-      <input type="hidden" name="contact[tags]" value="newsletter,early-access,{% if settings.christmas_enabled %}drop-001{% else %}drop-001{% endif %}">
+      <input type="hidden" name="contact[tags]" value="newsletter,early-access,drop-001">
       <div class="early-access-row">
         <input type="email" name="contact[email]" placeholder="EMAIL ADDRESS" aria-label="Email address" required>
-        <button type="submit">JOIN THE LIST →</button>
+        <button type="submit">Join the list</button>
       </div>
       {% if form.posted_successfully? %}<p class="early-access-success">YOU'RE IN.</p>{% endif %}
       {{ form.errors | default_errors }}

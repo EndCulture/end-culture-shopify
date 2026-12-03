@@ -1,14 +1,14 @@
 {% if settings.christmas_enabled %}<div class="announcement">{{ settings.christmas_announcement | escape }}</div><div class="ec-lights" aria-hidden="true">{% for i in (1..36) %}<i></i>{% endfor %}</div>{% else %}{% if section.settings.announcement != blank %}<div class="announcement">{{ section.settings.announcement }}</div>{% endif %}{% endif %}
 <header class="site-header">
-  <div class="header-home"><a href="/">HOME</a></div>
-  <button class="menu-toggle" aria-label="Menu" aria-controls="PrimaryNavigation">MENU</button>
+  <div class="header-home"><a class="ec-wordmark" href="{{ routes.root_url }}" aria-label="End Culture home">END CULTURE®</a><a class="ec-home-link" href="{{ routes.root_url }}">Home</a></div>
+  <button class="menu-toggle" aria-label="Menu" aria-controls="PrimaryNavigation">Menu</button>
   <nav class="nav" id="PrimaryNavigation">
-    <a href="/">HOME</a>
-    <a href="{{ routes.search_url }}?view=t-shirts">T-SHIRTS</a>
-    <a href="{{ routes.search_url }}?view=hats">HATS</a>
-    <a href="{{ routes.search_url }}?view=drops">DROPS</a>
-    <a href="{{ routes.search_url }}?view=journal">JOURNAL</a>
+    <a href="/">Home</a>
+    <a href="{{ routes.search_url }}?view=t-shirts">T-shirts</a>
+    <a href="{{ routes.search_url }}?view=hats">Hats</a>
+    <a href="{{ routes.search_url }}?view=drops">Drops</a>
+    <a href="{{ routes.search_url }}?view=journal">Journal</a>
   </nav>
-  <a class="cart-link" href="{{ routes.cart_url }}">BAG ({{ cart.item_count }})</a>
+  <a class="cart-link" href="{{ routes.cart_url }}">Bag ({{ cart.item_count }})</a>
 </header>
 {% schema %}{"name":"Header","settings":[{"type":"text","id":"announcement","label":"Announcement","default":"DROP 001 — T-SHIRTS / COMING SOON"}]}{% endschema %}
